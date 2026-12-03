@@ -1,0 +1,14 @@
+Component	Supported syntax
+Primary table	contact_data
+Engagement table	event_data
+Required output	contact_id, updated_at
+Comparisons	=, !=, >, <, >=, <=
+Logical operators	AND, OR, NOT
+Membership	IN, NOT IN
+Null comparisons	IS NULL, IS NOT NULL
+Date operations	TIMESTAMPADD, CURRENT_TIMESTAMP
+Array operations	ARRAY_CONTAINS
+String operations	CONTAINS_WORD
+Relationships	Supported joins on contact_id
+Row limits	Not supported
+Data modification	Not supported

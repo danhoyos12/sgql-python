@@ -1,0 +1,62 @@
+{
+  "policies": {
+    "exclude_welcome": {
+      "field": "created_at",
+      "op": "older_than_days",
+      "value": 13
+    },
+    "exclude_seedlist": {
+      "field": "seedlist",
+      "op": "is_null"
+    }
+  },
+  "policy_phrases": {
+    "exclude welcome series": "exclude_welcome",
+    "exclude seedlist": "exclude_seedlist"
+  },
+  "phrases": [
+    {
+      "pattern": "(?:last purchase|purchased) within (?:the last )?(\\d+) days?",
+      "field": "LastOrderDate",
+      "op": "within_days"
+    },
+    {
+      "pattern": "(?:last purchase|purchased) (?:more than|over) (\\d+) days? ago",
+      "field": "LastOrderDate",
+      "op": "older_than_days"
+    },
+    {
+      "pattern": "(?:have placed |placed )?at least (\\d+) orders?",
+      "field": "Orders",
+      "op": "gte"
+    },
+    {
+      "pattern": "(?:have spent |spent |net sales )(?:more than|over) \\$?(\\d+(?:\\.\\d+)?)",
+      "field": "NetSales",
+      "op": "gt"
+    },
+    {
+      "pattern": "(?:have spent |spent |net sales )at least \\$?(\\d+(?:\\.\\d+)?)",
+      "field": "NetSales",
+      "op": "gte"
+    },
+    {
+      "pattern": "active subscribers",
+      "field": "IsContinuity",
+      "op": "eq",
+      "value": 1
+    },
+    {
+      "pattern": "exclude active subscribers",
+      "field": "IsContinuity",
+      "op": "eq",
+      "value": 0
+    },
+    {
+      "pattern": "repeat purchasers",
+      "field": "Orders",
+      "op": "gte",
+      "value": 2
+    }
+  ]
+}

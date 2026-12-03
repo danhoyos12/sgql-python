@@ -1,0 +1,29 @@
+{
+  "custom_fields": [
+    {
+      "name": "LastOrderDate",
+      "field_type": "Date"
+    },
+    {
+      "name": "Orders",
+      "field_type": "Number"
+    },
+    {
+      "name": "NetSales",
+      "field_type": "Number"
+    },
+    {
+      "name": "IsContinuity",
+      "field_type": "Number"
+    },
+    {
+      "name": "seedlist",
+      "field_type": "Text"
+    },
+    {
+      "name": "sales",
+      "field_type": "Number"
+    }
+  ],
+  "reserved_fields": []
+}
